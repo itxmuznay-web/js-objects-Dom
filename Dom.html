@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>DOM</h1>
+    <button onclick="saygreet()">save</button>
+    <div id="result"></div>
+    <hr />
+    <h1>Counter</h1>
+
+    <div id="counter">0</div>
+    <button onclick="Increment()">Increment</button>
+    <button onclick="decrement()">Decrement</button>
+    <hr />
+    <h2 id="title">My First Dom</h2>
+    
+    <button onclick="changetitle()">Click to change title</button>
+
+    <script>
+      function saygreet() {
+        //document.write("hello I'm Muznay");
+        let divt = document.querySelector("#result");
+        divt.innerHTML = "I'm From Lahore";
+      }
+      let counterref = document.querySelector("#counter");
+
+      function Increment() {
+        counterref.innerHTML = Number(counterref.innerHTML) + 1;
+      }
+      function decrement() {
+        counterref.innerHTML = Number(counterref.innerHTML) - 1;
+      }
+      function changetitle() {
+        const title = document.getElementById("title");
+        title.textContent = "Title Change";
+      }
+      
+    </script>
+  </body>
+</html>

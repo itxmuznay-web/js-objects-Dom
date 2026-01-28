@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Form</h1>
+    <div>
+      <form
+        onsubmit="
+          CalculatePercentage();
+          return false;
+        "
+      >
+        <input
+          type="number"
+          name="obtainmarks"
+          class="obtainmarks"
+          id="obtainmarks"
+          placeholder="Enter your obtainmarks"
+        />
+        <input
+          type="number"
+          name="totalmarks"
+          id="totalmarks"
+          class="totalmarks"
+          placeholder="Enter your totalmarks"
+        />
+        <button>Calculate</button>
+      </form>
+    </div>
+    <div id="percentage-show"></div>
+
+    <script>
+      function CalculatePercentage() {
+        const obtInputRef = document.querySelector("#obtainmarks");
+        const totalInputRef = document.querySelector("#totalmarks");
+        const obtainmarks = Number(obtInputRef.value);
+        const totalmarks = Number(totalInputRef.value);
+        const percentage = (obtainmarks / totalmarks) * 100;
+        console.log(percentage);
+        const perDivRef =document.querySelector("#percentage-show");
+        perDivRef.innerHTML=`${percentage}% obtained`;
+      }
+    </script>
+  </body>
+</html>

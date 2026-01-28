@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Objects &Dom</h1>
+    <script>
+            let house = {
+              name: "Sunny",
+              location: "Lahore, Pakistan",
+              area: 2500,
+              floors: 2,
+              bedrooms: 4,
+              Garage: true,
+              ownergarden: {
+                Garden: true,
+                size: "500",
+                Fountain: true,
+              },
+              owner: {
+                name: "Ali Khan",
+                contact: "0300-1234567",
+                email: "muznay.khan@example.com",
+              },
+            };
+      ///Arrays of obj
+      let students = [
+  {
+    id: 1,
+    name: "munzay",
+    course: "web"
+  },
+  {
+    id: 2,
+    name: "ali",
+    course: "Digitalmarketing"
+  }
+];
+
+delete students[1].course;
+students[0].name = "Amna";
+
+console.log(students[0]);
+    </script>
+  </body>
+</html>
